@@ -239,5 +239,3 @@ Para dúvidas sobre personalização, consulte a seção "Exemplos de Personaliz
 
 ---
 
-**Versão:** 2.0 | **Última Atualização:** 2024 | **Status:** Ativo e Personalizável ✅
-"# Pipeline-Acad-de-Dados-Cl-nicos" 
